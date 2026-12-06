@@ -1,0 +1,28 @@
+h1{
+    color: mediumpurple;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: hotpink;
+}
+p{
+    text-align: center;
+    color: mediumpurple;
+    line-height: normal;
+}
+h2{
+    color: mediumpurple;
+    text-align: center
+;
+    text-decoration: underline;
+    text-decoration-color: hotpink;
+}
+ul{
+    text-align: center;
+    color: mediumpurple;
+    text-shadow: black;
+
+}
+body{
+    background-color: black;
+
+}
